@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "My AI summarizes 300-page novels, yet ask where yesterday's file went and it's a goldfish with a PhD.";
+  "My AI remembers every chat ever, yet greets me each morning like a goldfish with a PhD meeting me for the first time.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
